@@ -9,3 +9,17 @@ def buat_dek(dek):
 def acak_dek(dek):
     shuffle(dek)
     return dek
+
+def bagi_kartu(peserta, kartu, bagian):
+    dek = acak_dek(kartu)
+    awal = 0
+    for anggota in peserta:
+        bagian[anggota] = dek[awal:awal + 7]
+        awal = awal + 7
+    return bagian
+
+def cek_kartu(kartu,kiri,kanan):
+    ujung = {kiri,kanan}
+    if kartu[0] in ujung or kartu[1] in ujung:
+        return True
+    return False
