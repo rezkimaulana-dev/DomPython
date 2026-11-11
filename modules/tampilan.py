@@ -4,17 +4,36 @@ import platform
 LEBAR_GARIS = 44   # panjang garis maksimal
 MAKS_LEBAR = 70    # Lebar maksimal satu baris papan
 
-# membersihkan Layar terminal antara cls atau clear
 def bersihkan_layar():
     if platform.system() == "Windows":
         os.system("cls")
     else:
         os.system("clear")
 
-# membuat garis headline pada judul
 def garis(judul=""):
     if judul == "":
         print(" " + "-" * LEBAR_GARIS)
     else:
         sisa = LEBAR_GARIS - len(judul) - 4
         print(" — " + judul + " " + "-" * sisa)
+
+def kartu_berdiri(kartu, ujung): 
+    a = kartu[0]
+    b = kartu[1]
+    if ujung:
+        return ["╔═══╗", f"║ {a} ║", "╠═══╣", f"║ {b} ║", "╚═══╝"]
+    return ["┌───┐", f"│ {a} │", "├───┤", f"│ {b} │", "└───┘"]
+
+def kartu_rebahan(kartu, ujung):
+    a = kartu[0]
+    b = kartu[1]
+    kosong = " " * 9
+    if ujung:
+        kiri = "╔═══╦═══╗"
+        tengah = f"║ {a} ║ {b} ║"
+        kanan = "╚═══╩═══╝"
+    else:
+        kiri = "┌───┬───┐"
+        tengah = f"│ {a} │ {b} │"
+        kanan = "└───┴───┘"
+    return [kosong, kiri, tengah, bawah, kosong]
