@@ -23,3 +23,20 @@ def cek_kartu(kartu,kiri,kanan):
     if kartu[0] in ujung or kartu[1] in ujung:
         return True
     return False
+
+def bisa_jalan(tangan,kiri,kanan):
+    if kiri is None:
+         return True
+    for kartu in tangan:
+        if cek_kartu(kartu,kiri,kanan):
+                  return True
+        return False
+
+def taruh_papan(kartu,kiri,kakan):
+    #r = sisi akiri; l = sisi kakan/kanan
+    sisi=[]
+    if kiri in kartu:
+       sisi.append("l")
+    if kakan in kartu:
+       sisi.append("r")
+    return sisi

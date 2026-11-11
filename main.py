@@ -4,11 +4,20 @@ peserta=["player","CPU1","CPU2"]
 bagian = {}
 dek = []
 print(aturan.buat_dek(dek))
-print()
+print("tes acak")
 print(aturan.acak_dek(dek))
 print(len(dek))
 print(aturan.bagi_kartu(peserta,dek,bagian))
-print()
+print("tes cek kartu")
+tanggan = {"tangan": bagian}
 print(aturan.cek_kartu((3,5),5,4))
 print(aturan.cek_kartu((3,5),5,5))
 print(aturan.cek_kartu((3,5),1,1))
+print("tes bisa jalan")
+print(aturan.bisa_jalan(tanggan["tangan"]["player"],4,5))
+print(aturan.bisa_jalan(tanggan["tangan"]["player"],None,None))
+print(aturan.bisa_jalan(tanggan["tangan"]["player"],9,9))
+print("test taruh papam")
+print(aturan.taruh_papan((4,5),6,5))
+print(aturan.taruh_papan((4,5),4,1))
+print(aturan.taruh_papan((4,5),5,4))
