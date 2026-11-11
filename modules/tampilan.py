@@ -36,4 +36,16 @@ def kartu_rebahan(kartu, ujung):
         kiri = "┌───┬───┐"
         tengah = f"│ {a} │ {b} │"
         kanan = "└───┴───┘"
-    return [kosong, kiri, tengah, bawah, kosong]
+    return [kosong, kiri, tengah, kanan, kosong]
+
+def kartu_papan(kartu, ujung):
+    if kartu [0] == kartu [1]:
+        return kartu_berdiri(kartu, ujung)
+    return kartu_rebahan(kartu, ujung)
+
+def cetak_baris_kartu(daftar):
+    for r in range(5):
+        baris = " "
+        for gambar in daftar:
+            baris = baris + gambar[r] + " "
+        print(baris)
