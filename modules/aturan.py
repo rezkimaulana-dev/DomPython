@@ -40,3 +40,16 @@ def taruh_papan(kartu,kiri,kakan):
     if kakan in kartu:
        sisi.append("r")
     return sisi
+
+def giliran_selanjutnya(player,peserta):
+    #player ada -> Player, CPU1, CPU2
+    posisi = peserta.index(player)
+    posisi = (posisi + 1) % 3
+    return peserta[posisi]
+
+def cek_tangan_kosong(tangan,peserta):
+    #retun true jika player kartunya habis
+    for player in peserta:
+        if len(tangan[player]) == 0:
+            return True
+    return False
