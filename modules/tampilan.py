@@ -100,3 +100,34 @@ def cetak_tangan(tangan, tampilkan_indeks):
         print(baris)
 
     print()
+
+def cetak_header(game):
+    print(" DOMINO GAPLE")
+    garis()
+    print(" giliran : " + game["giliran"])
+    print(" CPU1    : " + str(len(game["tangan"]["CPU1"])) + " kartu")
+    print(" CPU2    : " + str(len(game["tangan"]["CPU2"])) + " kartu")
+    if len(game["riwayat"]) == 0:
+        print(" terakhir: -")
+    else:
+        print(" terakhir:")
+        for teks in game["riwayat"]:
+            print("  " + teks)
+    garis()
+
+def cetak_hasil(game, poin, pemenang, peserta):
+    bersihkan_layar()
+    print(" PERMAINAN SELESAI")
+    garis()
+    cetak_papan(game)
+    for nama in peserta:
+        garis("SISA " + nama + " (" + str(poin[nama]) + " poin)")
+        cetak_tangan(game["tangan"][nama], False)
+    garis()
+    if pemenang == "Player":
+        print(" ★ ANDA MENANG!")
+    elif pemenang == "seri":
+        print(" = SERI")
+    else:
+        print(" ✕ " + pemenang + " MENANG")
+    garis()

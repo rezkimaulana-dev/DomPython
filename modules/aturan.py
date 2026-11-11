@@ -68,3 +68,43 @@ def hitung_poin(tangan_player):
     for kartu in tangan_player:
         total = total + kartu[0] + kartu[1]
     return total
+
+def tentukan_pemenang(poin, peserta):
+    #poin terkecil menang, kondisi ada nama pemenang dan seri jika poin terkecil sama
+    terkecil = 999
+    for player in peserta:
+        if poin[player] < terkecil:
+            terkecil = poin[player]
+
+    pemenang = ""
+    jumlah = 0 
+    for player in peserta:
+        if poin[player] == terkecil:
+            jumlah = jumlah + 1
+            pemenang = player
+
+    if jumlah > 1:
+        return "Seri!"
+    return pemenang
+
+
+# tampilan
+def teks_kartu(kartu):
+    # mengubah kartu dari (0|0) -> ⌈0|0⌋
+    return "[]" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
+
+def teks_langkah(player, kartu ,sisi, papan_kosong):
+    if kartu is None:
+        return player + " PASS!"
+    teks = player + " " + teks_kartu(kartu)
+    if papan_kosong:
+        return teks
+    if sisi == "a":
+        return teks + " KIRI"
+    return teks + " KANAN"
+
+def catat(game, teks):
+    #menyimpan ke history
+    game["riwayat"].append(teks)
+    if len(game["riwayat"]) > 3:
+        game["riwayat"].pop(0)
