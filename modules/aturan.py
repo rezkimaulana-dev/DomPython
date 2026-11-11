@@ -91,7 +91,7 @@ def tentukan_pemenang(poin, peserta):
 # tampilan
 def teks_kartu(kartu):
     # mengubah kartu dari (0|0) -> ⌈0|0⌋
-    return "[]" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
+    return "[" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
 
 def teks_langkah(player, kartu ,sisi, papan_kosong):
     if kartu is None:
@@ -99,7 +99,7 @@ def teks_langkah(player, kartu ,sisi, papan_kosong):
     teks = player + " " + teks_kartu(kartu)
     if papan_kosong:
         return teks
-    if sisi == "a":
+    if sisi == "l":
         return teks + " KIRI"
     return teks + " KANAN"
 

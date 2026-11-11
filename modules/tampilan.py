@@ -80,7 +80,7 @@ def cetak_papan(game):
         print()
         cetak_baris_kartu(baris_kartu)
         print()
-        print(f"KIRI {game['kiri']} | KANAN {game['kanan']}")
+        print(f"KIRI : {game['kiri']} | KANAN : {game['kanan']}")
     garis()
 
 def cetak_tangan(tangan, tampilkan_indeks):
@@ -96,7 +96,7 @@ def cetak_tangan(tangan, tampilkan_indeks):
     if tampilkan_indeks:
         baris = " "
         for i in range(len(tangan)):
-            baris = baris + " " + "[" + str(i) + "]" + " "
+            baris = baris + " " + "[" + str(i) + "]" + "  "
         print(baris)
 
     print()
