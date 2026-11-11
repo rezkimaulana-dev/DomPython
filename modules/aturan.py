@@ -53,3 +53,18 @@ def cek_tangan_kosong(tangan,peserta):
         if len(tangan[player]) == 0:
             return True
     return False
+
+def semua_buntu(tangan,kiri,kanan,peserta):
+    #return true jika semua player tidak ada yang bisa jalan
+    for player in peserta:
+        if bisa_jalan(tangan[player], kiri, kanan):
+            # print("status", bisa_jalan(tangan[player], kiri, kanan))
+            return False
+        # print("status", bisa_jalan(tangan[player], kiri, kanan))
+    return True
+
+def hitung_poin(tangan_player):
+    total = 0
+    for kartu in tangan_player:
+        total = total + kartu[0] + kartu[1]
+    return total
