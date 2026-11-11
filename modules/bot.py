@@ -2,10 +2,6 @@ from random import choice
 from modules.aturan import taruh_papan,teks_langkah,catat
 from modules.pasang import pasang_kartu
 
-
-
-# mengeumpulkan langkah yang mungkin dimainkan players
-# hasil berupa list berisi kartu, jika kosong maka harus PASS
 def cari_pilihan(game, player):
     pilihan = []
     for kartu in game["tangan"][player]:
@@ -18,8 +14,6 @@ def cari_pilihan(game, player):
         pilihan.append((kartu, sisi[0]))
     return pilihan
 
-# Strategi bot pertama
-# bot membaung katu dengan nilai tertinggi dulu
 def pilih_terbesar(pilihan):
     terbaik = pilihan[0]
     poin_terbaik = terbaik[0][0] + terbaik[0][1]
@@ -31,12 +25,9 @@ def pilih_terbesar(pilihan):
             terbaik = pilih
     return terbaik
 
-# strategy bot kedua
-# memilih kartu secara acak
 def pilih_acak(pilihan):
     return choice(pilihan)
 
-# menjalankan bot saat gilirannya
 def giliran_bot(game, player):
     papan_kosong = game["kiri"] is None
     pilihan = cari_pilihan(game, player)
