@@ -21,7 +21,7 @@ def pasang_kanan(game, kartu):
 def pasang_kartu(game, kartu, sisi):
     if game["kiri"] is None:
         pasang_pertama(game, kartu)
-    elif sisi == "k":
+    elif sisi == "l":
         pasang_kiri(game, kartu)
     else:
         pasang_kanan(game, kartu)

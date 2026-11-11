@@ -30,10 +30,10 @@ def bisa_jalan(tangan,kiri,kanan):
     for kartu in tangan:
         if cek_kartu(kartu,kiri,kanan):
                   return True
-        return False
+    return False
 
 def taruh_papan(kartu,kiri,kakan):
-    #r = sisi akiri; l = sisi kakan/kanan
+    #l = sisi kiri; r = sisi kakan/kanan
     sisi=[]
     if kiri in kartu:
        sisi.append("l")
@@ -42,25 +42,20 @@ def taruh_papan(kartu,kiri,kakan):
     return sisi
 
 def giliran_selanjutnya(player,peserta):
-    #player ada -> Player, CPU1, CPU2
     posisi = peserta.index(player)
     posisi = (posisi + 1) % 3
     return peserta[posisi]
 
 def cek_tangan_kosong(tangan,peserta):
-    #retun true jika player kartunya habis
     for player in peserta:
         if len(tangan[player]) == 0:
             return True
     return False
 
 def semua_buntu(tangan,kiri,kanan,peserta):
-    #return true jika semua player tidak ada yang bisa jalan
     for player in peserta:
         if bisa_jalan(tangan[player], kiri, kanan):
-            # print("status", bisa_jalan(tangan[player], kiri, kanan))
             return False
-        # print("status", bisa_jalan(tangan[player], kiri, kanan))
     return True
 
 def hitung_poin(tangan_player):
@@ -70,7 +65,6 @@ def hitung_poin(tangan_player):
     return total
 
 def tentukan_pemenang(poin, peserta):
-    #poin terkecil menang, kondisi ada nama pemenang dan seri jika poin terkecil sama
     terkecil = 999
     for player in peserta:
         if poin[player] < terkecil:
@@ -88,9 +82,7 @@ def tentukan_pemenang(poin, peserta):
     return pemenang
 
 
-# tampilan
 def teks_kartu(kartu):
-    # mengubah kartu dari (0|0) -> ⌈0|0⌋
     return "[" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
 
 def teks_langkah(player, kartu ,sisi, papan_kosong):
@@ -104,7 +96,6 @@ def teks_langkah(player, kartu ,sisi, papan_kosong):
     return teks + " KANAN"
 
 def catat(game, teks):
-    #menyimpan ke history
     game["riwayat"].append(teks)
     if len(game["riwayat"]) > 3:
         game["riwayat"].pop(0)

@@ -10,8 +10,9 @@ def cari_pilihan(game, player):
         else:
             sisi = taruh_papan(kartu, game["kiri"],game["kanan"])
 
-    if len(sisi) > 0:
-        pilihan.append((kartu, sisi[0]))
+        if len(sisi) > 0:
+            pilihan.append((kartu, sisi[0]))
+            
     return pilihan
 
 def pilih_terbesar(pilihan):
