@@ -153,7 +153,7 @@ def cetak_hasil(game, poin, pemenang, peserta):
     garis()
     if pemenang == "Player":
         print(" ★ ANDA MENANG!")
-    elif pemenang == "seri":
+    elif pemenang == "Seri!":
         print(" = SERI")
     else:
         print(" ✕ " + pemenang + " MENANG!")
