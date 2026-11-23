@@ -1,13 +1,73 @@
-# DomPython Game
+# Nama Project
 
-=== ANGGOTA KELOMPOK ===
-- REZKI MAULANA (C030325098)
-- MIFTAKUL HUDA SEPTIAN EKA SAPUTRA (C030325070)
-- YUDA PANGESTU (C030325106)
-- MUHAMMAD ABDILLAH (C030325144)
-- AFID MAULANA TRIANDO (C030325003)
-- AKHMAD RIZAL (C030325062)
+DomPython: Game Domino Gaple berbasis CLI
 
-===DESKRIPSI GAME ===
+# Tanggal Mulai
 
-DomPython adalah game domino sederhana berbasis Command Line Interface (CLI) yang dikembangkan menggunakan bahasa pemrograman Python. Pemain dapat menikmati permainan domino melalui terminal dengan sistem permainan interaktif, mulai dari menyusun kartu hingga menentukan pemenang. Game ini dibuat untuk mengimplementasikan konsep dasar pemrograman Python dalam bentuk permainan yang menyenangkan.
+27 Oktober 2026
+
+# Tanggal Deadline
+
+-
+# Tugas Mata Kuliah
+
+Pemrograman Berorientasi Objek (PBO)
+
+# Nama Dosen
+
+Wanvy Arifha Saputra (Dosen Pengampu)
+
+# Deskripsi
+
+DomPython adalah game domino gaple berbasis Command Line Interface (CLI) yang dibuat dengan bahasa pemrograman Python. Pemain bermain di terminal melawan dua CPU, mulai dari pembagian kartu, pemasangan kartu di papan, sampai penentuan pemenang berdasarkan poin sisa kartu terkecil.
+
+Project ini dibuat sebagai Tugas UTS mata kuliah Pemrograman Berorientasi Objek, Politeknik Negeri Banjarmasin.
+
+# Jenis Project
+
+Tugas UTS (Pemrograman Berorientasi Objek)
+
+# Anggota
+
+| Nama                              | NIM         | Posisi     | URL Profile                                                                  |
+| --------------------------------- | ----------- | ---------- | ---------------------------------------------------------------------------- |
+| Rezki Maulana                     | C030325098  | maintainer | [https://github.com/rezkimaulana-dev](https://github.com/rezkimaulana-dev)   |
+| Miftakul Huda Septian Eka Saputra | C030325070  | developer  | -                                                                            |
+| Yuda Pangestu                     | C030325106  | developer  | -                                                                            |
+| Muhammad Abdillah                 | C030325144  | developer  | [https://github.com/abiingmuhammad](https://github.com/abiingmuhammad)       |
+| Afid Maulana Triando              | C030325003  | developer  | [https://github.com/maulanatriandoafid-hash](https://github.com/maulanatriandoafid-hash) |
+| Akhmad Rizal                      | C030325062  | developer  | [https://github.com/akhmadrizal982-cmyk](https://github.com/akhmadrizal982-cmyk) |
+
+# Fitur
+
+- Dek standar 28 kartu domino (0 sampai 6), diacak dan dibagi 7 kartu untuk tiap pemain
+- 3 pemain: Player (manusia), CPU1, dan CPU2
+- Pemasangan kartu otomatis diputar agar angkanya cocok dengan ujung kiri atau kanan papan
+- Giliran dilewati (PASS) otomatis jika tidak ada kartu yang cocok
+- Dua strategi bot: CPU1 memilih kartu terbesar, CPU2 memilih secara acak
+- Permainan berakhir saat ada pemain yang kartunya habis atau semua pemain buntu (game blocked)
+- Pemenang adalah pemain dengan poin sisa kartu terkecil
+
+# Cara Menjalankan
+
+Kebutuhan: Python 3.6 atau lebih baru. Tidak ada library tambahan.
+
+```bash
+git clone https://github.com/rezkimaulana-dev/DomPython.git
+cd DomPython
+python main.py
+```
+
+Saat giliran Player, ketik nomor indeks kartu yang ingin dipasang. Ketik `q` untuk keluar.
+
+# Struktur Folder
+
+```
+DomPython/
+├── main.py              # alur utama permainan dan input pemain
+└── modules/
+    ├── aturan.py        # dek, aturan jalan, giliran, poin, pemenang
+    ├── pasang.py        # memutar dan memasang kartu di papan
+    ├── bot.py           # strategi CPU1 dan CPU2
+    └── tampilan.py      # gambar kartu, papan, header, dan hasil di terminal
+```
