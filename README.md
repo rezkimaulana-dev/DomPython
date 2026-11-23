@@ -15,7 +15,7 @@ Pemrograman Berorientasi Objek (PBO)
 
 # Nama Dosen
 
-Wanvy Arifha Saputra (Dosen Pengampu)
+Wanvy Arifha Saputra, M.Kom. (Dosen Pengampu)
 
 # Deskripsi
 
@@ -32,7 +32,7 @@ Tugas UTS (Pemrograman Berorientasi Objek)
 | Nama                              | NIM         | Posisi     | URL Profile                                                                  |
 | --------------------------------- | ----------- | ---------- | ---------------------------------------------------------------------------- |
 | Rezki Maulana                     | C030325098  | maintainer | [https://github.com/rezkimaulana-dev](https://github.com/rezkimaulana-dev)   |
-| Miftakul Huda Septian Eka Saputra | C030325070  | developer  | https://github.com/yuudaDo                                                                            |
+| Miftakul Huda Septian Eka Saputra | C030325070  | developer  | https://github.com/LonelyNully                                                                            |
 | Yuda Pangestu                     | C030325106  | developer  | https://github.com/yuudaDo                                                                            |
 | Muhammad Abdillah                 | C030325144  | developer  | [https://github.com/abiingmuhammad](https://github.com/abiingmuhammad)       |
 | Afid Maulana Triando              | C030325003  | developer  | [https://github.com/maulanatriandoafid-hash](https://github.com/maulanatriandoafid-hash) |
