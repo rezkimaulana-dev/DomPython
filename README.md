@@ -2,11 +2,11 @@
 
 DomPython: Game Domino Gaple berbasis CLI
 
-# Tanggal Mulai
+## Tanggal Mulai
 
 27 Oktober 2026
 
-# Tanggal Deadline
+## Tanggal Deadline
 
 -
 # Tugas Mata Kuliah
@@ -32,8 +32,8 @@ Tugas UTS (Pemrograman Berorientasi Objek)
 | Nama                              | NIM         | Posisi     | URL Profile                                                                  |
 | --------------------------------- | ----------- | ---------- | ---------------------------------------------------------------------------- |
 | Rezki Maulana                     | C030325098  | maintainer | [https://github.com/rezkimaulana-dev](https://github.com/rezkimaulana-dev)   |
-| Miftakul Huda Septian Eka Saputra | C030325070  | developer  | -                                                                            |
-| Yuda Pangestu                     | C030325106  | developer  | -                                                                            |
+| Miftakul Huda Septian Eka Saputra | C030325070  | developer  | https://github.com/yuudaDo                                                                            |
+| Yuda Pangestu                     | C030325106  | developer  | https://github.com/yuudaDo                                                                            |
 | Muhammad Abdillah                 | C030325144  | developer  | [https://github.com/abiingmuhammad](https://github.com/abiingmuhammad)       |
 | Afid Maulana Triando              | C030325003  | developer  | [https://github.com/maulanatriandoafid-hash](https://github.com/maulanatriandoafid-hash) |
 | Akhmad Rizal                      | C030325062  | developer  | [https://github.com/akhmadrizal982-cmyk](https://github.com/akhmadrizal982-cmyk) |
