@@ -6,9 +6,6 @@ DomPython: Game Domino Gaple berbasis CLI
 
 27 Oktober 2026
 
-## Tanggal Deadline
-
--
 # Tugas Mata Kuliah
 
 Pemrograman Berorientasi Objek (PBO)
@@ -23,15 +20,11 @@ DomPython adalah game domino gaple berbasis Command Line Interface (CLI) yang di
 
 Project ini dibuat sebagai Tugas UTS mata kuliah Pemrograman Berorientasi Objek, Politeknik Negeri Banjarmasin.
 
-# Jenis Project
-
-Tugas UTS (Pemrograman Berorientasi Objek)
-
 # Anggota
 
 | Nama                              | NIM         | Posisi     | URL Profile                                                                  |
 | --------------------------------- | ----------- | ---------- | ---------------------------------------------------------------------------- |
-| Rezki Maulana                     | C030325098  | maintainer | [https://github.com/rezkimaulana-dev](https://github.com/rezkimaulana-dev)   |
+| Rezki Maulana                     | C030325098  | developer  | [https://github.com/rezkimaulana-dev](https://github.com/rezkimaulana-dev)   |
 | Miftakul Huda Septian Eka Saputra | C030325070  | developer  | https://github.com/LonelyNully                                                                            |
 | Yuda Pangestu                     | C030325106  | developer  | https://github.com/yuudaDo                                                                            |
 | Muhammad Abdillah                 | C030325144  | developer  | [https://github.com/abiingmuhammad](https://github.com/abiingmuhammad)       |
