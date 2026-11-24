@@ -59,7 +59,7 @@ def giliran_player(game):
     papan_kosong = game["kiri"] is None
     tampilan.garis("KARTU ANDA")
     print()
-    tampilan.cetak_tangan(tangan, True)
+    tampilan.cetak_tangan(tangan, True, game["kiri"], game["kanan"])
 
     # kalau tidak ada satupun kartu yang cocok (dicek pakai bisa_jalan()), otomatis PASS
     # catat PASS ke riwayat lalu return "selesai" supaya giliran pindah ke CPU

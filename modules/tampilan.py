@@ -1,5 +1,6 @@
 import os
 import platform
+from modules.aturan import cek_kartu
 
 LEBAR_GARIS = 44   # panjang garis maksimal
 MAKS_LEBAR = 70    # Lebar maksimal satu baris papan
@@ -105,14 +106,17 @@ def cetak_papan(game):
 ## TODO : mencetak kartu player dan menampilkan indeks setiap kartu
 # bagian awal cek apakah kartu player kosong, lalu jika tidak masuk ke perulangan untuk menampilkan kartu player yang dibungkus oleh list daftar
 # semua kartu wajib berdiri dan tidak boleh rebahan, dan terakhir menampilkan indeks keberapa kartu berada
-def cetak_tangan(tangan, tampilkan_indeks):
+def cetak_tangan(tangan, tampilkan_indeks, kiri=None, kanan=None):
     if len(tangan) == 0:
         print(" - ")
         return
 
     daftar = []
     for kartu in tangan:
-        daftar.append(kartu_berdiri(kartu, False))
+        # kalau papan masih kosong pakai (kiri is none)
+        bisa_dimainkan = kiri is None or cek_kartu(kartu, kiri, kanan)
+        daftar.append(kartu_berdiri(kartu, bisa_dimainkan))
+
     cetak_baris_kartu(daftar)
 
     if tampilkan_indeks:
