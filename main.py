@@ -28,15 +28,16 @@ def buat_game():
 # ada pilihan q untuk quit, lalu tingkat kedua ada mendeteksi selain dari angka (isdigit) makak tidak di terima inputannya
 # kalo sudah di pilih tinggal return angka (indeks kartu ke) yang di pilih
 def minta_pilihan(jumlah_kartu):
-    teks = input(" Pilih indeks (q = keluar): ")
-    if teks == "q" or teks == "Q":
-        return "q"
-    if teks.isdigit() == False:
+    try:
+        teks = input(" Pilih indeks (q = keluar): ")
+        if teks == "q" or teks == "Q":
+            return "q"
+        angka = int(teks)
+        if angka >= jumlah_kartu:
+            return "salah"
+        return angka
+    except ValueError:
         return "salah"
-    angka = int(teks)
-    if angka >= jumlah_kartu:
-        return "salah"
-    return angka
 
 ## TODO : misalkan kiri dan kanan di papan itu sama keduanya dalam 1 kartu
 # misal kiri : 2 lalu kanan : 5, dan kartu kita yang di pilih [2|5]
