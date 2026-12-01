@@ -52,12 +52,12 @@ def bisa_jalan(tangan,kiri,kanan):
 
 ## TODO : menaruh kartu di papan nantinya berfungsi memilih posisi kartu akan diletakan di mana
 # dan menggunakan list => [] untuk hasil returnnya
-def taruh_papan(kartu,kiri,kakan):
+def taruh_papan(kartu,kiri,kanan):
     #l = sisi kiri; r = sisi kakan/kanan
     sisi=[]
     if kiri in kartu:
        sisi.append("l")
-    if kakan in kartu:
+    if kanan in kartu:
        sisi.append("r")
     return sisi
 
