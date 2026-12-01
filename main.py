@@ -33,7 +33,7 @@ def minta_pilihan(jumlah_kartu):
         if teks == "q" or teks == "Q":
             return "q"
         angka = int(teks)
-        if angka >= jumlah_kartu:
+        if angka < 0 or angka >= jumlah_kartu:
             return "salah"
         return angka
     except ValueError:
