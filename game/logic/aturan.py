@@ -30,7 +30,7 @@ def bagi_kartu(peserta, kartu, bagian):
     return bagian
 
 ## TODO : cek kartu ini betugas mengecek satu unit kartu di bandingkan dengan kartu bisa jalan di papan
-# contoh kartu di papan r (kanan) : 2 dan l (kiri) : 3, satu aja selaras di bagian kartu ini artinya kartu bisa jalan
+# contoh kartu di papan r (kanan) : 2 dan l (kiri) : 4, satu aja selaras di bagian kartu ini artinya kartu bisa jalan
 # setiap unit data berbentuk tuple misal (1, 2) artinya index 0 dan 1, (0) kiri dan (1) kanan ini di bandikan dengan set => {} yang membungkus kiri dan kanan
 # return akan bernilai boolean (true/false) karena pilihannya bisa atau tidak
 def cek_kartu(kartu,kiri,kanan):
@@ -62,12 +62,12 @@ def taruh_papan(kartu,kiri,kanan):
     return sisi
 
 ## TODO : mnegecek giliran selanjutnya menentukan siapa yang akan jalan selanjutnya
-# alasan posisi rumusnya  (posisi + 1) % 3, misalkan peserta sudah ke-3 di modulo agar balik ke 1 (bukan 0)
+# alasan posisi rumusnya  (posisi + 1) % 4, misalkan peserta sudah ke-4 di modulo agar balik ke 1 (bukan 0)
 # dibanding menggunakan if else, ini lebih efesien dan ringkas
 # bagian return akan megnhasilkan posisi index (misal : posisi[1]/posisi[3])
-def giliran_selanjutnya(player,peserta):
+def giliran_selanjutnya(player,peserta, jumlah_pemain=4):
     posisi = peserta.index(player)
-    posisi = (posisi + 1) % 3
+    posisi = (posisi + 1) % jumlah_pemain
     return peserta[posisi]
 
 ## TODO : mengecek setiap (pakai for in) kartu pemain apakah sudah habis
@@ -141,7 +141,7 @@ def teks_langkah(player, kartu ,sisi, papan_kosong):
 ## TODO : mencatat riwayat jalan permainan 
 # karena jumlah pemain = 3, artinya jika sudah 3x riwayat maka data index pertama akan di hapus pakai pop()
 # mirip konsep FIFO
-def catat(game, teks):
+def catat(game, teks, jumlah_pemain=4):
     game["riwayat"].append(teks)
-    if len(game["riwayat"]) > 3:
+    if len(game["riwayat"]) > jumlah_pemain:
         game["riwayat"].pop(0)

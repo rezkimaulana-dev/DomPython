@@ -1,5 +1,4 @@
 from random import choice
-from time import sleep
 from .aturan import taruh_papan,teks_langkah,catat
 from .pasang import pasang_kartu
 
@@ -48,19 +47,15 @@ def pilih_acak(pilihan):
 def giliran_bot(game, player):
     papan_kosong = game["kiri"] is None
     pilihan = cari_pilihan(game, player)
-    sleep(0.5)
-    print(player + " Melihat kartu...")
     if len(pilihan) == 0:
-        sleep(1.5)
         print(player + " PASS!")
-        sleep(2.5)
         catat(game, teks_langkah(player, None, "",papan_kosong))
         return
-    sleep(0.5)
-    print(player + " Memilih kartu...")
-    sleep(2.5)
     if player == "CPU1":
         terpilih = pilih_terbesar(pilihan)
+    elif player == "CPU2":
+        strategi = [pilih_acak, pilih_terbesar]
+        terpilih = choice(strategi)(pilihan)
     else:
         terpilih = pilih_acak(pilihan)
 
