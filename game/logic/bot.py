@@ -48,7 +48,6 @@ def giliran_bot(game, player):
     papan_kosong = game["kiri"] is None
     pilihan = cari_pilihan(game, player)
     if len(pilihan) == 0:
-        print(player + " PASS!")
         catat(game, teks_langkah(player, None, "",papan_kosong))
         return
     if player == "CPU1":
