@@ -122,21 +122,21 @@ def tentukan_pemenang(poin, peserta):
 
 ## TODO : menampilkan teks kartu di bagian riwayat permainan 
 # karena unit kartu pasti indexnya 0 dan 1 maka returnnya tinggal pakai kartu[index]
-def teks_kartu(kartu):
-    return "[" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
+# def teks_kartu(kartu):
+#     return "[" + str(kartu[0]) + "|" + str(kartu[1]) + "]"
 
 ## TODO : menampilkan kondisi jalan si player di kiri/kanan/pass
 # jika kartu tidak ada artinya pass, dan pemilihan sisi nanti akan di atur oleh fungsi taruh_papan()
 # contoh return akan seperti ini "Player [1|2] KANAN" atau "CPU1 [0|3] KIRI" atau "CPU2 PASS!" 
-def teks_langkah(player, kartu ,sisi, papan_kosong):
-    if kartu is None:
-        return player + " PASS!"
-    teks = player + " " + teks_kartu(kartu)
-    if papan_kosong:
-        return teks
-    if sisi == "l":
-        return teks + " KIRI"
-    return teks + " KANAN"
+# def teks_langkah(player, kartu ,sisi, papan_kosong):
+#     if kartu is None:
+#         return player + " PASS!"
+#     teks = player + " " + teks_kartu(kartu)
+#     if papan_kosong:
+#         return teks
+#     if sisi == "l":
+#         return teks + " KIRI"
+#     return teks + " KANAN"
 
 ## TODO : mencatat riwayat jalan permainan 
 # karena jumlah pemain = 3, artinya jika sudah 3x riwayat maka data index pertama akan di hapus pakai pop()
