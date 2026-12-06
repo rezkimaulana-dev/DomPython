@@ -1,7 +1,7 @@
 from random import choice
 from time import sleep
-from modules.aturan import taruh_papan,teks_langkah,catat
-from modules.pasang import pasang_kartu
+from .aturan import taruh_papan,teks_langkah,catat
+from .pasang import pasang_kartu
 
 ## TODO : mencari pilihan kartu oleh otak CPU
 # pertama loop dulu semua tangan di kartu CPU, lalu jika bagian kiri itu None, maka taruh ke sisi left atau kiri
