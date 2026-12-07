@@ -91,6 +91,23 @@ def tentukan_pemenang(poin, peserta):
 
 
 
+def teks_kartu(kartu):
+    """Format kartu domino menjadi teks [a|b] untuk list maupun tuple."""
+    return f"[{kartu[0]}|{kartu[1]}]"
+
+
+def teks_langkah(player, kartu, sisi, papan_kosong):
+    """Format teks riwayat langkah pemain (pasang kartu atau PASS)."""
+    if kartu is None:
+        return f"{player} PASS!"
+    teks = f"{player} {teks_kartu(kartu)}"
+    if papan_kosong:
+        return teks
+    if sisi == "l":
+        return f"{teks} KIRI"
+    return f"{teks} KANAN"
+
+
 def catat(game, teks):
     game["riwayat"].append(teks)
     if len(game["riwayat"]) > 3:

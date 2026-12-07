@@ -1,7 +1,19 @@
 from random import choice
-from time import sleep
-from .aturan import taruh_papan,teks_langkah,catat
+from .aturan import taruh_papan, teks_langkah, catat
 from .pasang import pasang_kartu
+
+
+def _hapus_kartu_tangan(tangan, kartu):
+    """Hapus kartu dari tangan meski terjadi perbedaan tipe list vs tuple."""
+    if kartu in tangan:
+        tangan.remove(kartu)
+        return
+    target = (kartu[0], kartu[1])
+    target_terbalik = (kartu[1], kartu[0])
+    for item in tangan:
+        if (item[0], item[1]) in (target, target_terbalik):
+            tangan.remove(item)
+            return
 
 
 def cari_pilihan(game, player):
@@ -10,11 +22,11 @@ def cari_pilihan(game, player):
         if game["kiri"] is None:
             sisi = ["l"]
         else:
-            sisi = taruh_papan(kartu, game["kiri"],game["kanan"])
+            sisi = taruh_papan(kartu, game["kiri"], game["kanan"])
 
         if len(sisi) > 0:
             pilihan.append((kartu, sisi[0]))
-            
+
     return pilihan
 
 
@@ -35,6 +47,7 @@ def pilih_acak(pilihan):
 
 
 def giliran_bot(game, player):
+    """Jalankan satu giliran bot (CPU) dan perbarui papan, tangan, serta riwayat."""
     papan_kosong = game["kiri"] is None
     pilihan = cari_pilihan(game, player)
 
@@ -50,8 +63,7 @@ def giliran_bot(game, player):
     else:
         terpilih = pilih_acak(pilihan)
 
-    kartu = terpilih[0]
-    sisi = terpilih[1]
+    kartu, sisi = terpilih
     pasang_kartu(game, kartu, sisi)
-    game["tangan"][player].remove(kartu)
+    _hapus_kartu_tangan(game["tangan"][player], kartu)
     catat(game, teks_langkah(player, kartu, sisi, papan_kosong))
