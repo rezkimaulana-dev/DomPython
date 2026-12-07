@@ -3,4 +3,5 @@ from . import views
 
 urlpatterns = [
     path("", views.meja, name="meja"),
+    path("baru/", views.game_baru, name="game_baru"),
 ]
