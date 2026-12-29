@@ -64,3 +64,10 @@ DomPython/
     ├── bot.py           # strategi CPU1 dan CPU2
     └── tampilan.py      # gambar kartu, papan, header, dan hasil di terminal
 ```
+
+# Pengembangan dengan AI
+
+Sesuai arahan dosen pengampu, penggunaan alat bantu AI dalam project ini dicantumkan di sini:
+
+
+- **Claude** (Anthropic): digunakan sebagai asisten untuk perancangan struktur, penjelasan konsep, peninjauan kode, serta pembuatan dokumentasi (README, flowchart, dan slide presentasi).
